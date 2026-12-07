@@ -72,10 +72,10 @@ python -m src.fake_sensor_pub --device-id sim-node-01 --rate-hz 50 --inject-faul
 
 ---
 
-## Publishing to Your Own GitHub Account
+## Publishing to my Own GitHub Account
 
 ```bash
-git remote add origin https://github.com/<your-username>/mqtt-timescaledb-50hz-sensor-template.git
+git remote add origin [https://github.com//mqtt-timescaledb-50hz-sensor-template.git](https://github.com/thanthanswe0310/mqtt-timescaledb-50hz-sensor-template)
 git push -u origin main
 ```
 
