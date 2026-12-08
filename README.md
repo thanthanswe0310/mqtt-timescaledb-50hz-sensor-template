@@ -1,4 +1,4 @@
-# MQTT to TimescaleDB — High-Frequency (50 Hz) Sensor Ingestion Template
+# MQTT to TimescaleDB High-Frequency (50 Hz) Sensor Ingestion Template
 
 A clean, production-inspired Python template for streaming **high-frequency (50 Hz) multimodal sensor data** (e.g., 9-DoF IMU + multi-channel pressure arrays) from **Mosquitto MQTT** into **PostgreSQL 16 + TimescaleDB** with strict validation, batched bulk writes, device heartbeat monitoring, and lightweight anomaly flags.
 
